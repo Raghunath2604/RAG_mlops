@@ -1,0 +1,10 @@
+.venv
+__pycache__
+*.pyc
+.git
+mlruns
+logs/*.log
+monitoring/reports/*.html
+data/current.csv
+data/*.db
+data/*.db-*

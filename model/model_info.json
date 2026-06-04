@@ -1,0 +1,9 @@
+{
+  "provider": "open-meteo",
+  "target": "precipitation_next_hour",
+  "target_definition": "1 when real historical precipitation in the next hour is greater than 0 mm",
+  "training_start_date": "2026-03-08",
+  "training_end_date": "2026-05-07",
+  "training_rows": 7315,
+  "accuracy": 0.924812030075188
+}

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+logs/*.log
+monitoring/reports/*.html
+mlruns/
+data/*.db
+data/*.db-*
+
+.pytest_cache/
+.mypy_cache/
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
